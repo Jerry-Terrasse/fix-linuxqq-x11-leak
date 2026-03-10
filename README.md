@@ -53,6 +53,12 @@ time     event          module             module_offset
 20:25:22 XOpenDisplay   wrapper.node       0x5cb0c6b
 20:37:31 XOpenDisplay   wrapper.node       0x5cb0c6b
 20:37:32 XOpenDisplay   wrapper.node       0x5cb0c6b
+20:55:35 XOpenDisplay   wrapper.node       0x5cb0c6b
+20:55:35 XOpenDisplay   wrapper.node       0x5cb0c6b
+21:05:35 XOpenDisplay   wrapper.node       0x5cb0c6b
+21:10:37 XOpenDisplay   wrapper.node       0x5cb0c6b
+21:16:06 XOpenDisplay   wrapper.node       0x5cb0c6b
+21:16:06 XOpenDisplay   wrapper.node       0x5cb0c6b
 ```
 
 What to look for:
