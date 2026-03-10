@@ -91,3 +91,9 @@ make block \
 - Offsets are stable for the same `wrapper.node` binary, but may change after QQ updates.
 - After each QQ update, rerun the same flow: `build -> trace -> block`.
 
+
+For `.desktop` integration, we can modify the `Exec` line to enable the block:
+
+```ini
+Exec=env QQ_X11_BLOCK=1 QQ_X11_TARGET_OFFSET=0x5cb0c6b QQ_X11_TARGET_MODULE_SUFFIX=/wrapper.node LD_PRELOAD=/path/to/libx11block.so linuxqq %U
+```
